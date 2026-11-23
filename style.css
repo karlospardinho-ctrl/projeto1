@@ -1,0 +1,7 @@
+@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}
+
+/* Fundo rosa */
+body{background-color:#ffe9f3;}
+.bg-surface{background-color:#ffeef6 !important;}
+.bg-surface\/90{background-color:rgba(255,233,243,0.92) !important;}
+#horarios-celebracoes,.bg-surface-container-low{background-color:#fff5fa !important;}
